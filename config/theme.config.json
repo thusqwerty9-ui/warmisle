@@ -1,0 +1,6 @@
+{
+  "dayStartHour": 6,
+  "dayEndHour": 18,
+  "timeBasis": "visitor-local",
+  "_readme": "官网首页白天/黑夜切换时段。写死在页面 #site 的 data-day-start / data-night-start 上，改这里要同步改页面（读 meta 是同步的，运行时读文件会让首绘闪一帧错色）。"
+}

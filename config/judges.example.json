@@ -1,0 +1,8 @@
+{
+  "_note": "复制为 config/judges.json 后改成自己的演示账号。不要提交真实账号与手机号。",
+  "expires_at": 0,
+  "accounts": [
+    { "account": "demo01", "password": "change-this-password", "name": "演示账号" }
+  ],
+  "phones": []
+}

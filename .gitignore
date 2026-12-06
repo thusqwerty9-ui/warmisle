@@ -1,0 +1,27 @@
+# 凭据（永不入库）
+nuanyu/.env
+*.env
+!nuanyu/.env.example
+
+# 真实账号与评委配置：只提交示例
+config/judges.json
+!config/judges.example.json
+
+# 运行期数据：账号、对话记录、家属绑定、额度
+/data/
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+*.log
+
+# 本机历史与临时产物
+.backup/
+.copytool/
+evidence/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.DS_Store
